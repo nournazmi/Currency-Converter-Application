@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\convertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\convertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\convertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\convertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|d:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\currencyconverter\\currencyconverter\\forms\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\currencyconverter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D778C00-AF69-4E9A-A186-4DB90F0B6746}|CurrencyConverter\\CurrencyConverter.csproj|solutionrelative:currencyconverter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FavoritesForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T11:38:48.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\MainForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAkwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:58:22.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AnalysisForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\AnalysisForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\AnalysisForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T12:59:03.344Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrencyService.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Services\\CurrencyService.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Services\\CurrencyService.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Services\\CurrencyService.cs",
+              "RelativeToolTip": "CurrencyConverter\\Services\\CurrencyService.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAwwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T12:06:48.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FavoritesForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\FavoritesForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\FavoritesForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\FavoritesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:01:21.367Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RatesForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\RatesForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\RatesForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\RatesForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\RatesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:23:12.175Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConvertForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\ConvertForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\ConvertForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\ConvertForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\ConvertForm.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAA0wOAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:11:40.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConvertForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\ConvertForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\ConvertForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\ConvertForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\ConvertForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T14:26:56.531Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:49:16.902Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RatesForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\RatesForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\RatesForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\RatesForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\RatesForm.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAiwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T14:06:53.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:04:42.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AnalysisForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\AnalysisForm.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T10:47:07.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Program.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Program.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Program.cs",
+              "RelativeToolTip": "CurrencyConverter\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:41:48.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "CurrencyConverter\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T14:41:14.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Form1.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Form1.cs",
+              "ToolTip": "D:\\\u0628\u0631\u0645\u062C\u0629 \u0645\u0631\u0626\u064A\u0629\\CurrencyConverter\\CurrencyConverter\\Form1.cs [Design]",
+              "RelativeToolTip": "CurrencyConverter\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:45:48.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
